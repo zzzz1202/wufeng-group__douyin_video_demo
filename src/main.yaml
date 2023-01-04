@@ -33,7 +33,6 @@ $schema: Dialog
       谁: 吴枫
       说:
        - 今天我们会用15分钟，学习**批量采集抖音视频**的案例。
-       - <a href="https://chat.forchange.cn/"><font color=da7332>ChatGPT独立站版</font></a>
 
   - 大纲:
       标题: 1. 自上而下学习法
