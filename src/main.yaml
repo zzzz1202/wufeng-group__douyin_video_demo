@@ -33,7 +33,7 @@ $schema: Dialog
       谁: 吴枫
       说:
        - 今天我们会用15分钟，学习**批量采集抖音视频**的案例。
-       - <a href="http://www.baidu.com"trage="/_blank"百度</a>
+       - <a href="http://www.baidu.com"<font color=483D8B>百度</a>
 
   - 大纲:
       标题: 1. 自上而下学习法
