@@ -35,18 +35,20 @@ $schema: Dialog
       等级: 2
 
 
-
+  
   - 发言:
        谁: 吴枫
        说:
         - 这个案例代码的编程环境选用的是Python解释器和VSCode编辑器。
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉[吴枫安装指引](https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO)。
-        - 安装好之后，还需要安装Node系统文件，如果想要了解Node可点击链接阅读👉[Node文档](https://nodejs.org/en/docs/)
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉<a href="https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO"><font color=191970>吴枫安装指引</font></a>。
+        - 安装好之后，还需要安装Node系统文件，如果想要了解Node可点击链接阅读👉<a href="https://nodejs.org/en/docs/"><font color=191970>Node文档</font></a>
         - 同时我们也提供了Node安装包给大家下载。
         - |
          #### Node系统文件
-         * Windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/DOQIDWYP1670580894816.zip) 
-         * Mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/HICEITTN1671019277362.zip)
+         * Windows系统点击下载👉 <a href="https://res.pandateacher.com/DOQIDWYP1670580894816.zip"><font color=191970>Windows-Node文件</font></a>
+         * Mac系统点击下载👉<a href="https://res.pandateacher.com/HICEITTN1671019277362.zip"><font color=191970>Mac-Node文件</font></a>
+
+
 
   - 旁白: 案例代码包是学习案例代码的的一个重要素材。
   - 大纲:
@@ -55,7 +57,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 点击链接下载👉[抖音视频爬取代码包](https://res.pandateacher.com/4AR8T1IE1667903816399.zip)
+        - 点击链接下载👉<a href="https://res.pandateacher.com/4AR8T1IE1667903816399.zip"><font color=191970>抖音视频爬取代码包</font></a>
         - 完成代码包的解压后，使用VSCode打开文件，并新建终端，准备运行代码，如下👇
 
   - 图片:
@@ -84,24 +86,25 @@ $schema: Dialog
        - 名词: 提示
          解释: |
           这些库了解即可，因为是国外的网站，访问会受到一定的限制，需要梯子🪜才可以查看。
+
   - 发言:
       谁: 吴枫
       说:
        - |
-         *  [autopep8](https://pypi.org/project/autopep8/#installation)
-         *  [certifi](https://pypi.org/project/certifi/)
-         *  [charset-normalizer](https://pypi.org/project/charset-normalizer/)
-         *  [commonmark](https://pypi.org/project/commonmark/)
-         *  [dill](https://pypi.org/project/dill/)
-         *  [idna](https://pypi.org/project/idna/)
-         *  [multiprocess](https://pypi.org/project/multiprocess/)
-         *  [ply](https://pypi.org/project/ply/)
-         *  [pycodestyle](https://pypi.org/project/pycodestyle/)
-         *  [requests](https://pypi.org/project/requests/)
-         *  [rich](https://pypi.org/project/rich/)
-         *  [six](https://pypi.org/project/six/)
-         *  [toml](https://pypi.org/project/toml/)
-         *  [urllib3](https://pypi.org/project/urllib3/)
+         *  <a href="https://pypi.org/project/autopep8/#installation"><font color=191970>autopep8</font></a>
+         *  <a href="https://pypi.org/project/certifi/"><font color=191970>certifi</font></a>
+         *  <a href="https://pypi.org/project/charset-normalizer//"><font color=191970>charset-normalizer</font></a>
+         *  <a href="https://pypi.org/project/commonmark/"><font color=191970>commonmark</font></a>
+         *  <a href="https://pypi.org/project/dill/"><font color=191970>dill</font></a>
+         *  <a href="https://pypi.org/project/idna/"><font color=191970>idna</font></a>
+         *  <a href="https://pypi.org/project/multiprocess/"><font color=191970>multiprocess</font></a>
+         *  <a href="https://pypi.org/project/ply/"><font color=191970>ply</font></a>
+         *  <a href="https://pypi.org/project/pycodestyle/"><font color=191970>pycodestyle</font></a>
+         *  <a href="https://pypi.org/project/requests/"><font color=191970>requests</font></a>
+         *  <a href="https://pypi.org/project/rich/"><font color=191970>rich</font></a>
+         *  <a href="https://pypi.org/project/six/"><font color=191970>six</font></a>
+         *  <a href="https://pypi.org/project/toml/"><font color=191970>toml</font></a>
+         *  <a href="https://pypi.org/project/urllib3/"><font color=191970>urllib3</font></a>
   - 旁白: task.txt文件可以实现(爬虫)任务的个性化需求设置，是案例项目中的重要角色。        
   - 大纲:
       标题: 4. 要爬取的视频链接填写在task.txt文件。
