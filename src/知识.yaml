@@ -58,7 +58,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 点击链接下载👉<a href="https://res.pandateacher.com/4AR8T1IE1667903816399.zip"><font color=191970>抖音视频爬取代码包</font></a>
+        - 点击链接下载👉<a href="https://res.pandateacher.com/4AR8T1IE1667903816399.zip"><strong><font color=0000FF>抖音视频爬取代码包</strong></font></a>
         - 完成代码包的解压后，使用VSCode打开文件，并新建终端，准备运行代码，如下👇
 
   - 图片:
@@ -92,20 +92,20 @@ $schema: Dialog
       谁: 吴枫
       说:
        - |
-         *  <a href="https://pypi.org/project/autopep8/#installation"><font color=191970>autopep8</font></a>
-         *  <a href="https://pypi.org/project/certifi/"><font color=191970>certifi</font></a>
-         *  <a href="https://pypi.org/project/charset-normalizer//"><font color=191970>charset-normalizer</font></a>
-         *  <a href="https://pypi.org/project/commonmark/"><font color=191970>commonmark</font></a>
-         *  <a href="https://pypi.org/project/dill/"><font color=191970>dill</font></a>
-         *  <a href="https://pypi.org/project/idna/"><font color=191970>idna</font></a>
-         *  <a href="https://pypi.org/project/multiprocess/"><font color=191970>multiprocess</font></a>
-         *  <a href="https://pypi.org/project/ply/"><font color=191970>ply</font></a>
-         *  <a href="https://pypi.org/project/pycodestyle/"><font color=191970>pycodestyle</font></a>
-         *  <a href="https://pypi.org/project/requests/"><font color=191970>requests</font></a>
-         *  <a href="https://pypi.org/project/rich/"><font color=191970>rich</font></a>
-         *  <a href="https://pypi.org/project/six/"><font color=191970>six</font></a>
-         *  <a href="https://pypi.org/project/toml/"><font color=191970>toml</font></a>
-         *  <a href="https://pypi.org/project/urllib3/"><font color=191970>urllib3</font></a>
+         *  <a href="https://pypi.org/project/autopep8/#installation"><font color=0000FF>autopep8</font></a>
+         *  <a href="https://pypi.org/project/certifi/"><font color=0000FF>certifi</font></a>
+         *  <a href="https://pypi.org/project/charset-normalizer//"><font color=0000FF>charset-normalizer</font></a>
+         *  <a href="https://pypi.org/project/commonmark/"><font color=0000FF>commonmark</font></a>
+         *  <a href="https://pypi.org/project/dill/"><font color=0000FF>dill</font></a>
+         *  <a href="https://pypi.org/project/idna/"><font color=0000FF>idna</font></a>
+         *  <a href="https://pypi.org/project/multiprocess/"><font color=0000FF>multiprocess</font></a>
+         *  <a href="https://pypi.org/project/ply/"><font color=0000FF>ply</font></a>
+         *  <a href="https://pypi.org/project/pycodestyle/"><font color=0000FF>pycodestyle</font></a>
+         *  <a href="https://pypi.org/project/requests/"><font color=0000FF>requests</font></a>
+         *  <a href="https://pypi.org/project/rich/"><font color=0000FF>rich</font></a>
+         *  <a href="https://pypi.org/project/six/"><font color=0000FF>six</font></a>
+         *  <a href="https://pypi.org/project/toml/"><font color=0000FF>toml</font></a>
+         *  <a href="https://pypi.org/project/urllib3/"><font color=0000FF>urllib3</font></a>
   - 旁白: task.txt文件可以实现(爬虫)任务的个性化需求设置，是案例项目中的重要角色。        
   - 大纲:
       标题: 4. 要爬取的视频链接填写在task.txt文件。
