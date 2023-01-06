@@ -1,7 +1,7 @@
 {
   "name": "批量采集抖音视频",
   "description": "教你一个简单的方法批量下载无水印视频，新媒体运营的福音！",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "main": "main",
   "input": "src",
   "output": "out",
