@@ -41,13 +41,13 @@ $schema: Dialog
        说:
         - 这个案例代码的编程环境选用的是Python解释器和VSCode编辑器。
 
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉<a href="https://cleword.cn/system/public/shrFABYPmQJZJ5GNDjfMVbKM"><strong><font color=0000FF>吴枫安装指引</strong></font></a>。                
-        - 安装好之后，还需要安装Node系统文件，如果想要了解Node可点击链接阅读👉<a href="https://nodejs.org/en/docs/"><strong><font color=0000FF>Node文档</strong></font></a>
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉<a href="https://cleword.cn/system/public/shrFABYPmQJZJ5GNDjfMVbKM"target="_blank"><strong><font color=0000FF>吴枫安装指引</strong></font></a>。                
+        - 安装好之后，还需要安装Node系统文件，如果想要了解Node可点击链接阅读👉<a href="https://nodejs.org/en/docs/"target="_blank"><strong><font color=0000FF>Node文档</strong></font></a>
         - 同时我们也提供了Node安装包给大家下载。
         - |
          #### Node系统文件
-         * Windows系统点击下载👉 <a href="https://res.pandateacher.com/DOQIDWYP1670580894816.zip"><strong><font color=0000FF>Windows-Node文件</strong></font></a>
-         * Mac系统点击下载👉<a href="https://res.pandateacher.com/HICEITTN1671019277362.zip"><strong><font color=0000FF>Mac-Node文件</strong></font></a>
+         * Windows系统点击下载👉 <a href="https://res.pandateacher.com/DOQIDWYP1670580894816.zip"target="_blank"><strong><font color=0000FF>Windows-Node文件</strong></font></a>
+         * Mac系统点击下载👉<a href="https://res.pandateacher.com/HICEITTN1671019277362.zip"target="_blank"><strong><font color=0000FF>Mac-Node文件</strong></font></a>
 
 
 
@@ -58,7 +58,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 点击链接下载👉<a href="https://res.pandateacher.com/4AR8T1IE1667903816399.zip"><strong><font color=0000FF>抖音视频爬取代码包</strong></font></a>
+        - 点击链接下载👉<a href="https://res.pandateacher.com/4AR8T1IE1667903816399.zip"target="_blank"><strong><font color=0000FF>抖音视频爬取代码包</strong></font></a>
         - 完成代码包的解压后，使用VSCode打开文件，并新建终端，准备运行代码，如下👇
 
   - 图片:
@@ -92,20 +92,20 @@ $schema: Dialog
       谁: 吴枫
       说:
        - |
-         *  <a href="https://pypi.org/project/autopep8/#installation"><font color=0000FF>autopep8</font></a>
-         *  <a href="https://pypi.org/project/certifi/"><font color=0000FF>certifi</font></a>
-         *  <a href="https://pypi.org/project/charset-normalizer//"><font color=0000FF>charset-normalizer</font></a>
-         *  <a href="https://pypi.org/project/commonmark/"><font color=0000FF>commonmark</font></a>
-         *  <a href="https://pypi.org/project/dill/"><font color=0000FF>dill</font></a>
-         *  <a href="https://pypi.org/project/idna/"><font color=0000FF>idna</font></a>
-         *  <a href="https://pypi.org/project/multiprocess/"><font color=0000FF>multiprocess</font></a>
-         *  <a href="https://pypi.org/project/ply/"><font color=0000FF>ply</font></a>
-         *  <a href="https://pypi.org/project/pycodestyle/"><font color=0000FF>pycodestyle</font></a>
-         *  <a href="https://pypi.org/project/requests/"><font color=0000FF>requests</font></a>
-         *  <a href="https://pypi.org/project/rich/"><font color=0000FF>rich</font></a>
-         *  <a href="https://pypi.org/project/six/"><font color=0000FF>six</font></a>
-         *  <a href="https://pypi.org/project/toml/"><font color=0000FF>toml</font></a>
-         *  <a href="https://pypi.org/project/urllib3/"><font color=0000FF>urllib3</font></a>
+         *  <a href="https://pypi.org/project/autopep8/#installation"target="_blank"><strong><font color=0000FF>autopep8</strong></font></a>
+         *  <a href="https://pypi.org/project/certifi/"target="_blank"><strong><font color=0000FF>certifi</strong></font></a>
+         *  <a href="https://pypi.org/project/charset-normalizer//"target="_blank"><strong><font color=0000FF>charset-normalizer</strong></font></a>
+         *  <a href="https://pypi.org/project/commonmark/"target="_blank"><strong><font color=0000FF>commonmark</strong></font></a>
+         *  <a href="https://pypi.org/project/dill/"target="_blank"><strong><font color=0000FF>dill</strong></font></a>
+         *  <a href="https://pypi.org/project/idna/"target="_blank"><strong><font color=0000FF>idna</strong></font></a>
+         *  <a href="https://pypi.org/project/multiprocess/"target="_blank"><strong><font color=0000FF>multiprocess</strong></font></a>
+         *  <a href="https://pypi.org/project/ply/"target="_blank"><strong><font color=0000FF>ply</strong></font></a>
+         *  <a href="https://pypi.org/project/pycodestyle/"target="_blank"><strong><font color=0000FF>pycodestyle</strong></font></a>
+         *  <a href="https://pypi.org/project/requests/"target="_blank"><strong><font color=0000FF>requests</strong></font></a>
+         *  <a href="https://pypi.org/project/rich/"target="_blank"><strong><font color=0000FF>rich</strong></font></a>
+         *  <a href="https://pypi.org/project/six/"target="_blank"><strong><font color=0000FF>six</strong></font></a>
+         *  <a href="https://pypi.org/project/toml/"target="_blank"><strong><font color=0000FF>toml</strong></font></a>
+         *  <a href="https://pypi.org/project/urllib3/"target="_blank"><strong><font color=0000FF>urllib3</strong></font></a>
   - 旁白: task.txt文件可以实现(爬虫)任务的个性化需求设置，是案例项目中的重要角色。        
   - 大纲:
       标题: 4. 要爬取的视频链接填写在task.txt文件。
