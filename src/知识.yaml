@@ -113,8 +113,11 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-       - 点击task.txt文件，按照下面👇所提供的图进行填写，最后用**快捷键【ctrl+s】**进行保存。
-
+       - |
+        点击task.txt文件，按照下面👇所提供的图进行填写，最后用**快捷键【ctrl+s】**进行保存。
+        ```python
+        https://www.douyin.com/user/MS4wLjABAAAAUDRMdteF-tylNCnOmYQ_iSnAo26f-i5Jlzbd2G9uwvB3TjsMrFvSyphtRmYfR7H6
+        ```
   - 图片:
         地址: https://res.pandateacher.com/KRNNI6831670831850534.png
   - 发言:
