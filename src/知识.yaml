@@ -11,18 +11,17 @@ $schema: Dialog
       等级: 1
     - 标题: 基本教程
       等级: 1
-    - 标题: 1. 安装编程环境与系统文件
+    - 标题: 1. 安装编程环境
       等级: 2
-    - 标题: 1.1 Python环境、Vscode编辑器、Node系统文件
+    - 标题: 1.1 Python环境与Vscode编辑器
       等级: 3
-
+    - 标题: 1.2 所依赖的模块库
+      等级: 3
     - 标题: 2. 下载代码文件并解压
       等级: 2
-    - 标题: 3. VScode终端输入安装模块的指令
+    - 标题: 3. 运行代码文件
       等级: 2
-    - 标题: 4. 要爬取的视频链接填写在task.txt文件。
-      等级: 2
-    - 标题: 5. VScode终端运行程序执行的指令
+    - 标题: 4. 查看下载视频
       等级: 2
  
   内容:
@@ -32,12 +31,10 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-       - 这个案例就是爬取抖音视频，那它可以实现怎样的效果呢？
-       - 我们一起来看一下👇
-  - 视频:
-      地址: https://res.pandateacher.com/ZGMKL48P1670231379034.mov
+       - 首先我们直接来看看它实现的效果吧👇
+  - 视频: 
+      地址: https://res.pandateacher.com/4XKKPW9F1675334490228.mp4
       对齐: 居中  #可以设置居中居左居右
-      自动全屏播放: 是
   - 发言:
       谁: 吴枫
       说:
@@ -62,12 +59,11 @@ $schema: Dialog
       说:
        - 在这些情况下，我们今天运行的代码就可以很好地帮助人们解决问题。
        - 它能帮助你使用电脑批量获取视频，且不受平台的下载限制。
-       - 除此之外，你获取的视频会非常纯净，因为它不会带有任何水印。
 
   - 发言:
       谁: 吴枫
       说:
-        - 接下来我们一起了解一下本案例的基本教程吧。
+        - 接下来我们一起来看看实现案例的基本教程吧。
   - 大纲:
       标题: 基本教程
       等级: 1
@@ -75,7 +71,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 当让，我相信你们也曾经想要尝试**用技术的方式**解决重复下载视频的工作。
+        - 当然，我相信你们也曾经想要尝试**用技术的方式**解决重复下载视频的工作。
         - 但是你们会发现，**网络上的实操步骤文档**，对于python初学者来说，**难以实现代码运行成功的效果**。
 
   - 发言:
@@ -97,23 +93,52 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 首先，安装运行代码环境是跑一个代码项目的重要步骤。
+
+
+
   - 大纲:
-      标题: 1. 安装编程环境与系统文件
+      标题: 1. 安装编程环境
       等级: 2
   - 大纲:
-      标题: 1.1 Python环境、VScode编辑器、Node系统
+      标题: 1.1 Python 环境与 Vscode 编辑器
       等级: 3
+
   - 发言:
        谁: 吴枫
        说:
-        - 本案例代码的编程环境选用的是Python环境和VScode编辑器。
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装课，可以注册课灵并登录吴枫订阅平台并进行学习，点击链接👉[吴枫订阅平台](https://wufeng.cleword.com/invite-join/invt71ojww0Sa4qVas0BhSswj)。
-        - 安装好之后，还需要安装Node系统文件，如果想要了解Node可点击链接阅读👉[Node文档](https://nodejs.org/en/docs/)
-        - 同时我们也提供了Node安装包给大家下载
-        - |
-         #### Node系统文件
-         * Windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) 
-         * Mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
+        - 本案例的实现需要安装 Python 环境以及 VSCode 编辑器。
+        - 如果在安装过程中遇到困难，我也为你准备了详细的教程，点击👉<a href="https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO"><strong><font color=0000FF>安装指引</strong></font></a>就可以进入页面了。
+        - 记得在该页面中将 Python 环境以及 VSCode 编辑器都安装成功，这样就能开始本次案例的体验了。
+  - 大纲:
+      标题: 1.2 所依赖的模块库
+      等级: 3
+
+  - 发言:
+      谁: 吴枫
+      说: 
+      - 本案例所依赖的模块库如下，如果感兴趣，你可以依次点击了解。
+      - |
+          * PyQt5 <a href="https://www.riverbankcomputing.com/static/Docs/PyQt5/" target="_blank"><strong><font color=0000FF>官网</strong></font></a>
+          * Requests <a href="https://requests.readthedocs.io/en/latest/" target="_blank"><strong><font color=0000FF>官网</strong></font></a>
+          * lxml <a href="https://lxml.de/tutorial.html" target="_blank"><strong><font color=0000FF>官方文档</strong></font></a> 
+
+  - 发言:
+      谁: 吴枫
+      说: 
+      - |
+       安装的方式比较简单，依次在不同的终端输入以下命令，并按回车键运行。
+       ```python
+       pip install PyQt5 -i https://pypi.tuna.tsinghua.edu.cn/simple
+       ```
+       ```python
+       pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple
+       ```
+       ```python
+       pip install lxml -i https://pypi.tuna.tsinghua.edu.cn/simple
+       ```
+      - 注意，安装一个模块后，一定要**重新打开终端**来安装下一个模块。
+  - 图片: 
+      地址: https://res.pandateacher.com/M6BJ13L51675331398108.png
 
 
   - 大纲:
@@ -122,98 +147,112 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 接下来第二步就是下载我提供的案例代码包，这个也是我们后面学习案例代码的的一个重要素材。
-        - 点击链接下载👉[抖音视频爬取代码包](https://res.pandateacher.com/4AR8T1IE1667903816399.zip)
-        - 完成代码包的解压后，使用VScode打开文件，并新建终端，准备运行代码，如下👇
+        - 点击链接下载👉<a href="https://res.pandateacher.com/6F6VS11J1675331313167.zip" target="_blank"><strong><font color=0000FF>代码文件</strong></font></a>。
+        - 将代码文件的解压后，使用 VSCode 打开文件。
 
   - 图片:
-        地址: https://res.pandateacher.com/CENWS72D1668246768818.png
-  - 发言:
-      谁: 吴枫
-      说:
-       - 如果你顺利地完成上面的操作，就可以安装本案例所需要的模块和库了。
-  - 大纲:
-      标题: 3. VScode终端输入安装模块的指令
-      等级: 2
-  - 发言:
-       谁: 吴枫
-       说: 
-        - 复制以下代码，粘贴在终端，点击回车运行。
-        - |
-         ```python
-         pip install -r requirements.txt
-         ```
-
+        地址: https://res.pandateacher.com/J9Z9OYFV1675331396966.png
 
   - 发言:
        谁: 吴枫
        说:
+        - 打开后，需要选择【信任此作者】。
+  - 图片:
+      地址: https://res.pandateacher.com/AYV1XUT41675331397100.png
 
-        - 本案例所依赖的**模块**和**库**，是让这个代码成功跑起来的核心关键点。
+  - 发言:
+       谁: 吴枫
+       说:
+        - 接着要找到【TikTokMultiGUI】文件并点击打开，我们会通过它形成的程序来进行视频下载。
+        - 但是你会发现它的右上角并没有出现可以运行的【▶】符号。
+        - 如果右下角出现【是否安装 python 扩展】的提示，你可以直接点击**是**，然后进入安装。
+  - 图片:
+      地址: https://res.pandateacher.com/OHMJ54HI1675331397440.png
 
-
+  - 发言:
+       谁: 吴枫
+       说:
+       - 如果没有出现这个提示，且右上角也没有出现【▶】符号，你可以跟随下图的步骤来安装。
+  - 图片:
+      地址: https://res.pandateacher.com/3XXQDO3S1675331398266.png
   - 发言:
       谁: 吴枫
       说:
-       - |
-         本项目依赖的模块，可以点击下方链接进行查看👇
-         *  [autopep8](https://pypi.org/project/autopep8/#installation)
-         *  [certifi](https://pypi.org/project/certifi/)
-         *  [charset-normalizer](https://pypi.org/project/charset-normalizer/)
-         *  [commonmark](https://pypi.org/project/commonmark/)
-         *  [dill](https://pypi.org/project/dill/)
-         *  [idna](https://pypi.org/project/idna/)
-         *  [multiprocess](https://pypi.org/project/multiprocess/)
-         *  [ply](https://pypi.org/project/ply/)
-         *  [pycodestyle](https://pypi.org/project/pycodestyle/)
-         *  [requests](https://pypi.org/project/requests/)
-         *  [rich](https://pypi.org/project/rich/)
-         *  [six](https://pypi.org/project/six/)
-         *  [toml](https://pypi.org/project/toml/)
-         *  [urllib3](https://pypi.org/project/urllib3/)
+       - 出现【▶】符号后，你就可以点击它来运行文件了。
+
+
+
+  - 大纲:
+      标题: 3. 运行代码文件
+      等级: 2
+  - 发言:
+      谁: 吴枫
+      说:
+      - 点击运行后，它会提示你更新程序系统，你可以输入【y】，然后按回车键继续运行。
+      - 如果更新成功的话，它会直接将程序打开。
+  - 图片:
+      地址: https://res.pandateacher.com/9EE6SXCO1675331397774.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 但如果它提示你**因为网络问题而更新失败**，也可以将这个终端删除后，重新点击【▶】键运行文件。
+  - 图片: 
+      地址: https://res.pandateacher.com/2R2FXJ971675334774138.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 如果反复操作还是不能更新成功的话，你可以直接输入【n】并**回车**，选择不更新系统。
+  - 图片: #云桌面
+      地址: https://res.pandateacher.com/Z46GF4IL1675331398608.png 
+  - 发言:
+      谁: 吴枫
+      说:
+      - 现在程序就会自动弹出来，如果没有，我们也可以直接在下面点击程序图标打开。
+      - |
+        打开后，**复制**下面的用户主页链接，选中程序**原本的链接**后，将这个**粘贴**进去，**点击**右边的【咻咻】按钮。
+        ```python
+        https://www.douyin.com/user/MS4wLjABAAAA3LyAwVX66kHVO6UtchOXl_duwxBXrQzRwE89E-WKT0I
+        ```
+  - 图片: 
+      地址: https://res.pandateacher.com/8GFM2HFC1675332848605.gif
+  - 发言:
+      谁: 吴枫
+      说:
+      - 运行后，它就在后台帮你**爬取视频**了。
+      - 回到 VSCode 找到 Download 文件夹，点开就能看到视频在下载。
+  - 图片: 
+      地址: https://res.pandateacher.com/8FBMOP2L1675331398630.png
+
+  - 大纲:
+      标题: 4. 查看下载视频
+      等级: 2
+  - 发言:
+      谁: 吴枫
+      说:
+      - 我们直接点击视频就可以查看它。
+  - 图片: 
+      地址: https://res.pandateacher.com/F6N5HM8T1675331399184.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 需要注意的是，这样的**打开方式**会影响到**视频的解码**，可能会出现**无法播放**或**没有声音**的情况。
+      - 其实我们同样可以在【代码文件】中找到【Download】文件。
+  - 图片: 
+      地址: https://res.pandateacher.com/ERBS7Q231675333709113.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 然后按照【Download > post > 风变编程】的路径找到文件夹，点开就能看到视频了。
+  - 图片: 
+      地址: https://res.pandateacher.com/NVSJBZ621675333709003.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 但是找到了视频文件不代表就能顺利播放，偶尔用电脑自带的播放器打开也会出现**解码错误**。
+      - 这时因为代码在网页中**直接爬取了数据**，而不是通过 API 接口**下载视频**的。
+      - 在运行中，程序有时出现了一些**小失误**，这是很**正常的现象**。
+      - 毕竟我们没有官方网页开放的**权限**，仅凭本事**爬取**到了这些视频。
+      - 你可以选择下载一些**包容度更高的播放器**，或者对视频进行一些**更专业的处理**。
+      - 那么到这里，所有的实操步骤都结束了。
+
         
-  - 大纲:
-      标题: 4. 要爬取的视频链接填写在task.txt文件。
-      等级: 2
-  - 发言:
-      谁: 吴枫
-      说:
-       - task.txt文件可以实现(爬虫)任务的个性化需求设置，是案例项目中的重要角色。
-       - 点击task.txt文件，按照下面👇所提供的图进行填写。
-
-  - 图片:
-        地址: https://res.pandateacher.com/IMTBH1KY1668246845946.png
-  - 发言:
-       谁: 吴枫
-       说:
-        - 最后用快捷键【ctrl+s】进行保存。
-  - 大纲:
-      标题: 5. VScode终端运行程序执行的指令
-      等级: 2
-  - 发言:
-       谁: 吴枫
-       说:
-        - 复制以下代码，粘贴在终端，点击回车运行。
-        - |
-       
-         ```python
-         python main.py
-         ```
-  - 发言:
-       谁: 吴枫
-       说:
-        - 代码运行结束后，如图👇：
-  - 图片:
-        地址: https://res.pandateacher.com/WCCQY3WL1668246808261.png
-  - 发言:
-      谁: 吴枫
-      说:
-       - 下载好的短视频存放在代码文件里，如图👇：
-  - 图片:
-        地址: https://res.pandateacher.com/D6K7BMWU1667898454761.png
-  - 发言:
-      谁: 吴枫
-      说:
-       - 这个案例代码在**5分钟内**不成功解决了日常重复下载短视频的工作，实现真正地提效和短视频自由。
-
-       
