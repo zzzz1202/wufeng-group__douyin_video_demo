@@ -61,7 +61,6 @@ $schema: Dialog
   - 图片: 
       地址: https://res.pandateacher.com/M6BJ13L51675331398108.png
 
-
   - 大纲:
       标题: 2. 运行代码文件
       等级: 1
@@ -159,6 +158,5 @@ $schema: Dialog
       - 然后按照【Download > post > 风变编程】的路径找到文件夹，点开就能看到视频了。
   - 图片: 
       地址: https://res.pandateacher.com/NVSJBZ621675333709003.png
-
 
         
