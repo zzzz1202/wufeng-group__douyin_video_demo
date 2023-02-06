@@ -2,36 +2,18 @@ $schema: Dialog
 
 对话:
   标题: 抖音视频爬虫案例分享
-
-  大纲列表:
-    - 标题: 1.打开文件夹
-      等级: 1
-    - 标题: a.在桌面找到【代码运行文件】，单击右键，选择【通过Code打开】
-      等级: 2
-    - 标题: b.选择信任此作者
-      等级: 2
-    - 标题: 2.爬取抖音视频
-      等级: 1
-    - 标题: a.点击文件夹最下方的【task.txt】
-      等级: 2
-    - 标题: b.将下面的链接粘贴在下图所示的代码框内
-      等级: 2
-    - 标题: c.在软件上方的导航栏找到【终端】，打开它并点击下方的【新建终端】
-      等级: 2
-    - 标题: d.在终端窗口输入一条指令：python main.py
-      等级: 2
-    - 标题: e.输入完指令之后，点击【enter】回车键，使代码开始运行。
-      等级: 2
-    - 标题: 3.查看本地下载的视频文件
-      等级: 1
-    - 标题: a.在vscode内部查看
-      等级: 2
-    - 标题: b.在电脑文件夹里查看
-      等级: 2
-      
+        
   人物列表:
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  大纲列表:
+    - 标题: 1. 安装所依赖的模块库
+      等级: 1
+    - 标题: 2. 运行代码文件
+      等级: 1
+    - 标题: 3. 查看下载视频
+      等级: 1
+      
   内容:   
  
   - 发言:
@@ -42,212 +24,139 @@ $schema: Dialog
 
   - 云桌面上传:
       云桌面id: dt-lMXiTwLf 
-      文件名: 系统文件
-      链接: https://res.pandateacher.com/DOQIDWYP1670580894816.zip
-  - 云桌面上传:
-      云桌面id: dt-lMXiTwLf 
       文件名: 代码运行文件
-      链接: https://res.pandateacher.com/4AR8T1IE1667903816399.zip
+      链接: https://res.pandateacher.com/BCT8MAMD1675327257447.zip
 
   - 旁白: 点击【上传至云桌面】
-
   - 发言:
       谁: 吴枫
       说:
-        - 这是你将要使用的系统文件和代码文件压缩包，点击【上传至云桌面】，系统会自动帮助你解压至云桌面。
-        - 一定要等待它解压完成后，再使用VSCode打开文件夹，不然会导致报错。
+        - 这是你将要使用的代码文件，系统会自动帮助你解压至云桌面。
+        - 一定要等待它解压完成后，再使用VSCode打开文件夹。
   - 图片:
-      地址: https://res.pandateacher.com/A8PJW5911670831503205.png
+      地址: https://res.pandateacher.com/T5WLUM3K1670916000817.png
+  - 发言:
+      谁: 吴枫
+      说:
+        - 接下来根据左边提示，在右边云桌面实操吧。
+
+  - 大纲:
+      标题: 1. 安装所依赖的模块库
+      等级: 1
+  - 发言:
+      谁: 吴枫
+      说: 
+      - |
+       依次在不同的终端输入以下命令，并按回车键运行。
+       ```python
+       pip install PyQt5 -i https://pypi.tuna.tsinghua.edu.cn/simple
+       ```
+       ```python
+       pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple
+       ```
+       ```python
+       pip install lxml -i https://pypi.tuna.tsinghua.edu.cn/simple
+       ```
+      - 注意，安装一个模块后，一定要**重新打开终端**来安装下一个模块。
+  - 图片: 
+      地址: https://res.pandateacher.com/M6BJ13L51675331398108.png
+
+  - 大纲:
+      标题: 2. 运行代码文件
+      等级: 1
+  - 发言:
+       谁: 吴枫
+       说:
+        - 首先使用 VSCode 打开【代码文件】。
+
+  - 图片:
+        地址: https://res.pandateacher.com/J9Z9OYFV1675331396966.png
 
   - 发言:
        谁: 吴枫
        说:
-        - 在开始操作之前，要先安装Node系统。
-        - 如果你没有安装Node的经验，可以跟着下面的视频完成安装👇
-  - 视频:
-      地址: https://res.pandateacher.com/GFRGULHB1670833208046.mp4
+        - 打开后，需要选择【信任此作者】。
+  - 图片:
+      地址: https://res.pandateacher.com/AYV1XUT41675331397100.png
+
   - 发言:
        谁: 吴枫
        说:
-        - 接下来开始运行代码，请跟随下图的**实现步骤**逐一完成每个步骤。
-        - 一定要记得看清楚步骤的细节提示！！这个非常重要！！
-
-  - 大纲:
-      标题: 1.打开文件夹
-      等级: 1
-  - 大纲:
-      标题: a.在桌面找到【代码运行文件】，右键点击它，选择【通过Code打开/Open with VSCode】
-      等级: 2
+        - 接着要找到【TikTokMultiGUI】文件并点击打开，我们会通过它形成的程序来进行视频下载。
+        - 但是你会发现它的右上角并没有出现可以运行的【▶】符号。
+        - 如果右下角出现【是否安装 python 扩展】的提示，你可以直接点击**是**，然后进入安装。
   - 图片:
-        地址: https://res.pandateacher.com/T9XXNQOG1670831850104.jpg
-  - 大纲:
-      标题: b.选择信任此作者
-      等级: 2
-  - 图片:
-        地址: https://res.pandateacher.com/QMRVZJ3A1670831850399.png
-  - 发言:
-      谁: 吴枫
-      说:
-       - 打开后应该如图下所示：
-  - 图片:
-        地址: https://res.pandateacher.com/97Y5UF981670831850418.png
-  - 发言:
-      谁: 吴枫
-      说:
-       - 打开后是否如图所示？
-  - 单选:
-        选项:
-          - 是的，没问题
-          - 不是，长得不一样
-  - 匹配:
-    - 模式: 是的，没问题
-      内容: 
-      - 发言:
-          谁: 吴枫
-          说:
-           - 不错，那我们继续往下走。
-    - 模式: 不是，长得不一样
-      内容:
-      - 发言:
-          谁: 吴枫
-          说:
-           - 联系你的助教老师帮助你吧。
-  - 大纲:
-      标题: 2.爬取抖音视频
-      等级: 1
-  - 大纲:
-      标题: a.点击文件夹最下方的【task.txt】
-      等级: 2
-  - 图片:
-        地址: https://res.pandateacher.com/KRNNI6831670831850534.png
-  - 大纲:
-      标题: b. 将下面的链接粘贴在上图所示的代码框内
-      等级: 2
-  - 发言:
-      谁: 吴枫 
-      说:
-      - |
-            ```python
-            https://www.douyin.com/user/MS4wLjABAAAAF5ZfVgdRbJ3OPGJPMFHnDp2sdJaemZo3Aw6piEtkdOA
-            ```
+      地址: https://res.pandateacher.com/OHMJ54HI1675331397440.png
 
   - 发言:
-      谁: 吴枫
-      说:
-       - 粘贴好了吗？下面有个非常重要的步骤，就是**保存**！！
-       - 按住【ctrl+s】保存，能够防止代码留白，防止程序**找不到下载链接**。
-  - 大纲:
-      标题: c.在软件上方的导航栏找到【终端】，打开它并点击下方的【新建终端】
-      等级: 2
+       谁: 吴枫
+       说:
+       - 如果没有出现这个提示，且右上角也没有出现【▶】符号，你可以跟随下图的步骤来安装。
   - 图片:
-        地址: https://res.pandateacher.com/5J4ZTK3U1670831850790.png
+      地址: https://res.pandateacher.com/3XXQDO3S1675331398266.png
   - 发言:
       谁: 吴枫
       说:
-       - 在终端窗口输入一条指令👇：
+       - 出现【▶】符号后，你就可以点击它来运行文件了。
   - 发言:
       谁: 吴枫
       说:
-       - |
+      - 点击运行后，它会提示你更新程序系统，你可以输入【y】，然后按回车键继续运行。
+      - 如果更新成功的话，它会直接将程序打开。
+  - 图片:
+      地址: https://res.pandateacher.com/9EE6SXCO1675331397774.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 但如果它提示你**因为网络问题而更新失败**，也可以将这个终端删除后，重新点击【▶】键运行文件。
+  - 图片: 
+      地址: https://res.pandateacher.com/2R2FXJ971675334774138.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 如果反复操作还是不能更新成功的话，你可以直接输入【n】并**回车**，选择不更新系统。
+  - 图片: #云桌面
+      地址: https://res.pandateacher.com/Z46GF4IL1675331398608.png 
+  - 发言:
+      谁: 吴枫
+      说:
+      - 现在程序就会自动弹出来，如果没有，我们也可以直接在下面点击程序图标打开。
+      - |
+        打开后，**复制**下面的用户主页链接，选中程序**原本的链接**后，将这个**粘贴**进去，**点击**右边的【咻咻】按钮。
         ```python
-        pip install -r requirements.txt
+        https://www.douyin.com/user/MS4wLjABAAAA3LyAwVX66kHVO6UtchOXl_duwxBXrQzRwE89E-WKT0I
         ```
-       - 如图👇
-  - 图片:
-        地址: https://res.pandateacher.com/R1SWPVED1670831849761.png  
+  - 图片: 
+      地址: https://res.pandateacher.com/8GFM2HFC1675332848605.gif
   - 发言:
       谁: 吴枫
       说:
-       - 这样就可以将代码所依赖的模块和库安装好。如图👇：
-  - 图片:
-        地址: https://res.pandateacher.com/4CQ34H9X1670831849663.png
-  - 大纲:  
-      标题: d.新建一个终端，并在终端输入运行指令
-      等级: 2
-  - 发言:
-      谁: 吴枫
-      说:
-       - 在终端窗口输入👇：
-  - 发言:
-      谁: 吴枫
-      说:
-       - |
-        ```python
-        python main.py
-        ```
-  - 图片:
-      地址: https://res.pandateacher.com/PTLASU5Q1670832223758.png
+      - 运行后，它就在后台帮你**爬取视频**了。
+      - 回到 VSCode 找到 Download 文件夹，点开就能看到视频在下载。
+  - 图片: 
+      地址: https://res.pandateacher.com/8FBMOP2L1675331398630.png
+
   - 大纲:
-      标题: e.点击【enter】回车键，使代码开始运行
-      等级: 2
-  - 发言:
-      谁: 吴枫
-      说:
-       - 运行成功的图如下：
-  - 图片:
-        地址: https://res.pandateacher.com/VVUHQ59L1670831850700.png
-  - 发言:
-      谁: 吴枫
-      说:
-       - 是否如图所示？
-  - 单选:
-        选项:
-          - 是的，我运行成功了
-          - 不是，没有出现图中的内容
-  
-  - 匹配:
-    - 模式: 是的，我运行成功了
-      内容: 
-      
-      - 发言:
-          谁: 吴枫
-          说:
-           - 太棒了，恭喜你成功爬取视频了。
-      - 撒花: 
-    - 模式: 不是，没有出现图中的内容
-      内容:
-      - 发言:
-          谁: 吴枫
-          说:
-           - 检查一下task是否保存，保存后再重新来一遍**新建终端**的操作试试看？相信你一定没问题。
-  - 发言:
-      谁: 吴枫
-      说: 
-      - 这里我还为你准备了几个链接，都是非常有趣的视频，可以多尝试几次。
-      - |
-            ```python
-            https://www.douyin.com/user/MS4wLjABAAAAUDRMdteF-tylNCnOmYQ_iSnAo26f-i5Jlzbd2G9uwvB3TjsMrFvSyphtRmYfR7H6
-            ```
-      - |
-            ```python
-            https://www.douyin.com/user/MS4wLjABAAAAZ4tsdtwes8aLJLES5I-Vg5tH3V8Z_G-PabQBFNOROrA
-            ```
-      - |
-            ```python
-            https://www.douyin.com/user/MS4wLjABAAAAi6Nb_EEl9mNO4xaCsoPE5TtM3YAjnpLB45EU5zALC68
-            ```
-  - 发言:
-      谁: 吴枫
-      说: 
-      - 还是跟之前一样，把链接粘贴到task文件里，然后按步骤操作就能运行了。
-  - 大纲:
-      标题: 3.查看本地下载的视频文件
+      标题: 3. 查看下载视频
       等级: 1
-  - 大纲:
-      标题: a.在VSCode内部查看
-      等级: 2
-  - 图片:
-        地址: https://res.pandateacher.com/6WRIGFM61670831849228.png
   - 发言:
       谁: 吴枫
       说:
-       - 下载的视频文件会出现在文件夹里，点击即可查看。
-  - 大纲:
-      标题: b.在电脑文件夹里查看
-      等级: 2
-  - 图片:
-        地址: https://res.pandateacher.com/OORWK2821670831852487.png
+      - 我们直接点击视频就可以查看它。
+  - 图片: 
+      地址: https://res.pandateacher.com/F6N5HM8T1675331399184.png
   - 发言:
       谁: 吴枫
       说:
-       - 看到红框里的文件夹路径了吗？下载的视频文件就保存在这里。
+      - 需要注意的是，这样的**打开方式**会影响到**视频的解码**，可能会出现**无法播放**或**没有声音**的情况。
+      - 其实我们同样可以在【代码文件】中找到【Download】文件。
+  - 图片: 
+      地址: https://res.pandateacher.com/ERBS7Q231675333709113.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 然后按照【Download > post > 风变编程】的路径找到文件夹，点开就能看到视频了。
+  - 图片: 
+      地址: https://res.pandateacher.com/NVSJBZ621675333709003.png
+
+        
