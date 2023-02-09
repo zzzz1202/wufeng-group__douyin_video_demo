@@ -59,7 +59,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 本案例的实现需要安装 Python 环境以及 VSCode 编辑器。
-        - 如果在安装过程中遇到困难，我也为你准备了详细的教程，点击👉<a href="https://wufeng.cleword.com/invite-join/invtlO9nKIMrz407OpYqVJvWO"><strong><font color=0000FF>安装指引</strong></font></a>就可以进入页面了。
+        - 如果在安装过程中遇到困难，我也为你准备了详细的教程，点击👉<a href="https://cleword.cn/system/public/shrFABYPmQJZJ5GNDjfMVbKM"target="_blank"><strong><font color=0000FF>吴枫安装指引</strong></font></a>就可以进入页面了。
         - 记得在该页面中将 Python 环境以及 VSCode 编辑器都安装成功，这样就能开始本次案例的体验了。
   - 大纲:
       标题: 1.2 所依赖的模块库
